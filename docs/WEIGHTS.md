@@ -18,5 +18,5 @@ The upstream repository also carries `pytorch_model.bin` (595,364,077 bytes) and
 ## DIMER hosting
 
 - MIT permits use, modification, redistribution and commercial use subject to preservation of the licence and copyright notice. DIMER may mirror the pinned snapshot in its model store under those terms; the weights are redistributed unmodified.
-- Loader trust boundary: `transformers` 4.57.6 builds the native `EsmModel` / `EsmForSequenceClassification` and `EsmTokenizer` classes for this checkpoint. The pipeline passes `trust_remote_code=False` and `local_files_only=True`, so no upstream Python is executed and no file is resolved from the Hub or an HF cache on the snapshot path.
+- Loader trust boundary: `transformers` 5.20.2 builds the native `EsmModel` / `EsmForSequenceClassification` and `EsmTokenizer` classes for this checkpoint. The pipeline passes `trust_remote_code=False` and `local_files_only=True`, so no upstream Python is executed and no file is resolved from the Hub or an HF cache on the snapshot path.
 - Line endings: `.gitattributes` carries `weights/** -text`, so a Windows checkout cannot rewrite a snapshot file's newlines and break its recorded digest.
